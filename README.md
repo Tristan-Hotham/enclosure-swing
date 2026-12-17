@@ -63,14 +63,20 @@ python3 code/09_release.py     # blog post, Zenodo files, cover note
 
 ## Sources and licences
 
-- Caprettini, B. and Voth, H.-J. (2020) Rage against the machines: labor-saving technology and unrest in industrializing England. *American Economic Review: Insights* 2(3), 305 to 320. https://doi.org/10.1257/aeri.20190385. Replication data: openICPSR 117044 V1, https://doi.org/10.3886/E117044V1 (CC BY 4.0). Swing incidents from Holland, M. (ed.) (2005) *Swing Unmasked*.
+- Caprettini, B. and Voth, H.-J. (2020) Rage against the machines: labor-saving technology and unrest in industrializing England. *American Economic Review: Insights* 2(3), 305 to 320. https://doi.org/10.1257/aeri.20190385. Replication data: openICPSR 117044 V1, https://doi.org/10.3886/E117044V1. Swing incidents from Holland, M. (ed.) (2005) *Swing Unmasked*.
 - Chronological Table of Private and Personal Acts and Chronological Table of Local Acts, legislation.gov.uk. Contains public sector information licensed under the Open Government Licence v3.0. Compiled in Hotham, T. (2026) Fencing the commons, Zenodo, https://doi.org/10.5281/zenodo.23873003.
 - Wikidata place coordinates (CC0). Base map: OpenFreeMap, OpenMapTiles, OpenStreetMap contributors (ODbL).
 
-Text, figures and derived data: CC BY 4.0 (please also credit Caprettini and Voth). Code: MIT (see `LICENSE`).
+My own text, figures and analysis: CC BY 4.0 (please also credit Caprettini and Voth). Code: MIT (see `LICENSE`).
 
 ## Citation
 
 Hotham, T. (2026) Enclosure and the Swing riots: a pre-specified parish-level test of the grievance hypothesis, England and Wales, 1830 to 1831. Zenodo. https://doi.org/10.5281/zenodo.24091976
 
 I wrote the text, with drafting and editing assistance from Claude (Anthropic), which also helped prepare the analysis code. I reviewed and checked all text and results.
+
+## Parish data
+
+Credit Bruno Caprettini and Hans-Joachim Voth for the parish data. The study originally recorded CC BY 4.0 for their deposit. I could not independently confirm the V1 licence or any exceptions for third-party material. Check the deposit before redistributing the parish files. [Replication data, version 1](https://doi.org/10.3886/E117044V1).
+
+The Captain Swing and Enclosure Swing tables agree on all 10,699 parish IDs and the ten fields they share. This comparison checks consistency between the two studies. It does not independently validate the original observations.

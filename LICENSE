@@ -8,5 +8,9 @@ The above copyright notice and this permission notice shall be included in all c
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
-Text, figures and derived data: Creative Commons Attribution 4.0 International (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/.
-The parish data derive from Caprettini and Voth's replication package (CC BY 4.0); the enclosure Acts from legislation.gov.uk (Open Government Licence v3.0); place coordinates from Wikidata (CC0).
+My own text, figures and analysis: Creative Commons Attribution 4.0 International (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/.
+The parish data derive from Caprettini and Voth's replication package (openICPSR V1); the enclosure Acts from legislation.gov.uk (Open Government Licence v3.0); place coordinates from Wikidata (CC0).
+
+Third-party material
+
+Credit Bruno Caprettini and Hans-Joachim Voth for the parish data. The study originally recorded CC BY 4.0 for their deposit. I could not independently confirm the V1 licence or any exceptions for third-party material. Check the deposit before redistributing the parish files. Replication data, version 1 — https://doi.org/10.3886/E117044V1
